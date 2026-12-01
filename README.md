@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SpaceOps Unified: Autonomous Spacecraft & Ground Station Mission Operations Platform
 
 **SpaceOps Unified** fully integrates the engines, models, APIs, and interactive UI from all four aerospace projects into one cohesive platform:
@@ -56,3 +57,6 @@ Open `http://localhost:8000` in a browser for the unified React UI (Orbit Globe,
 ```bash
 PYTHONPATH=src pytest tests/
 ```
+=======
+# ORBIT-RESQ
+>>>>>>> aef3f8514f718c287fc1e198d19ef7f3a176620f
