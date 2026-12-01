@@ -1,0 +1,40 @@
+stations:
+  hyderabad:
+    name: "Hyderabad Ground Station (ISRO/NRSC)"
+    lat_deg: 17.44
+    lon_deg: 78.47
+    alt_m: 540.0
+    min_elevation_deg: 10.0
+    slew_rate_az_deg_s: 3.0
+    slew_rate_el_deg_s: 1.5
+    reconfig_time_s: 30.0
+
+  svalbard:
+    name: "Svalbard Satellite Station (KSAT)"
+    lat_deg: 78.22
+    lon_deg: 15.40
+    alt_m: 450.0
+    min_elevation_deg: 10.0
+    slew_rate_az_deg_s: 4.0
+    slew_rate_el_deg_s: 2.0
+    reconfig_time_s: 25.0
+
+  fairbanks:
+    name: "Fairbanks Ground Station (NOAA/NASA)"
+    lat_deg: 64.84
+    lon_deg: -147.72
+    alt_m: 130.0
+    min_elevation_deg: 10.0
+    slew_rate_az_deg_s: 3.0
+    slew_rate_el_deg_s: 1.5
+    reconfig_time_s: 30.0
+
+  singapore:
+    name: "Singapore Equatorial Station"
+    lat_deg: 1.35
+    lon_deg: 103.82
+    alt_m: 15.0
+    min_elevation_deg: 10.0
+    slew_rate_az_deg_s: 3.5
+    slew_rate_el_deg_s: 1.8
+    reconfig_time_s: 30.0

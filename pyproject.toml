@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spaceops-unified"
+version = "2.0.0"
+description = "Unified Autonomous Space Mission Operations Platform integrating PassBeacon, GSPS (OR-Tools CP-SAT), Argus-RL (Gymnasium PPO), and NASA JPL Telemanom (Stacked LSTM + NDT)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "sgp4>=2.27",
+    "skyfield>=1.55",
+    "ortools>=9.15",
+    "torch>=2.0.0",
+    "gymnasium>=0.29.0",
+    "stable-baselines3>=2.0.0",
+    "more-itertools>=10.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.22.0",
+    "websockets>=13.0",
+    "pydantic>=2.0.0",
+    "click>=8.0.0",
+    "requests>=2.31.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "httpx>=0.27.0"]
+
+[project.scripts]
+spaceops = "spaceops.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,96 @@
+# ==============================================================================
+# SpaceOps Unified .gitignore
+# ==============================================================================
+
+# -------------------------
+# Python & Bytecode
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+wheels/
+sdist/
+pip-wheel-metadata/
+*.whl
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Testing, Typing & Linting
+# -------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.coverage
+htmlcov/
+coverage.xml
+
+# -------------------------
+# Frontend (React / Vite / Node)
+# -------------------------
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -------------------------
+# Astrodynamics & TLE Cache
+# -------------------------
+data/tle_cache/
+data/tle/*.txt
+!data/snapshot_*.txt
+tle_backup.txt
+
+# -------------------------
+# Generated Reports, Logs & ML Artifacts
+# -------------------------
+mission_report.json
+results/
+reports/
+*.csv
+*.pkl
+*.npy
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.log
+*.trc
+tensorboard/
+tb-logs/
+wandb/
+
+# -------------------------
+# Notebooks, IDEs & OS
+# -------------------------
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

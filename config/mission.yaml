@@ -1,0 +1,33 @@
+mission:
+  name: "ARGUS-1 Autonomous Earth Observation & Telemetry Operations"
+  tle_file: "data/snapshot_2026-08-25.txt"
+  primary_station: "hyderabad"
+  simulation:
+    duration_hours: 24.0
+    time_step_s: 30.0
+    downlink_freq_hz: 2200.0e6
+    min_contact_duration_s: 120.0
+  spacecraft:
+    battery_capacity_wh: 1200.0
+    initial_battery_pct: 85.0
+    solar_power_sun_w: 450.0
+    hotel_power_drain_w: 120.0
+    payload_power_drain_w: 320.0
+    downlink_power_drain_w: 240.0
+    ssmm_storage_capacity_gb: 512.0
+    initial_storage_gb: 40.0
+    downlink_rate_mbps: 300.0
+    image_size_gb: 8.5
+    lookahead_horizon: 4
+  scheduler:
+    algorithm: "exact_or_heuristic"
+    w1_duration: 1.0
+    w2_elevation: 1.0
+    w3_priority: 50.0
+  telemetry:
+    sampling_period_s: 1.0
+    anomaly_detection:
+      window_size: 30
+      batch_size: 70
+      smoothing_perc: 0.05
+      pruning_pct: 0.13
